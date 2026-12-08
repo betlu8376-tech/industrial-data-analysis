@@ -56,7 +56,8 @@ def answer_with_context(client:OpenAI, question, hits):
         model="deepseek-flash",
         messages=message,
         max_tokens=2048,
-        extra_body={"thinking": {"type": "disabled"}}
+        extra_body={"thinking": {"type": "disabled"}},
+        temperature=0.5
     )
 
 
